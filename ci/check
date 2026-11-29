@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# gitops-practice CI (github-policy contract): its secrets and standards checks.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+./scripts/check-secrets.sh
+./scripts/check-standards.sh
